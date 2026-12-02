@@ -138,7 +138,7 @@
   [
     "18",
     "KLM-CK-TT-MCT-003",
-    "Máy cắt thép tấm thủy lực VR 8x3000 2,5m x 8mm",
+    "Máy cắt thép tấm thủy lực 2,5m x 8mm",
     "",
     "",
     "24/06/2026"
@@ -802,7 +802,7 @@
   [
     "101",
     "KLM-CK-CKC-MP-004",
-    "Máy phay CNC AF-1000 (Số 1)",
+    "Máy phay CNC AF-1000",
     "",
     "",
     "24/06/2026"
@@ -810,7 +810,7 @@
   [
     "102",
     "KLM-CK-CKC-MP-003",
-    "Máy phay CNC AF-1250II (Số 2)",
+    "Máy phay CNC AF-1250II",
     "",
     "",
     "24/06/2026"
@@ -818,7 +818,7 @@
   [
     "103",
     "KLM-CK-CKC-MT-001",
-    "Máy phay CNC LG-1000(Số 3)",
+    "Máy phay CNC LG-1000",
     "",
     "",
     ""
@@ -985,7 +985,7 @@
   ],
   [
     "124",
-    "KLM-CK-HT-MHS-012",
+    "KLM-CK-HB-MH-001",
     "Máy hàn 350FR2",
     "",
     "",
@@ -993,814 +993,542 @@
   ],
   [
     "125",
-    "KLM-CK-HT-MHS-013",
-    "Máy hàn 350FR2 (Số 2)",
+    "KLM-CK-HB-MH-002",
+    "Máy hàn 350FR2",
     "",
     "",
     "20/05/2025"
   ],
   [
     "126",
-    "KLM-CK-HT-MHS-014",
-    "Máy hàn 350FR2 (Số 3)",
+    "KLM-CK-HB-MH-003",
+    "Máy hàn 350FR2",
     "",
     "",
     "20/05/2025"
   ],
   [
     "127",
-    "KLM-CK-HT-MHS-015",
-    "Máy hàn 350FR2 (Số 4)",
+    "KLM-CK-HB-MH-004",
+    "Máy hàn 350FR2",
     "",
     "",
     "20/05/2025"
   ],
   [
     "128",
-    "KLM-CK-HT-MHS-016",
-    "Máy hàn 350FR2 (Số 5)",
+    "KLM-CK-HB-MH-005",
+    "Máy hàn 350FR2",
     "",
     "",
     "20/05/2025"
   ],
   [
     "129",
-    "KLM-CK-HT-MHS-017",
-    "Máy hàn 350FR2 (Số 6)",
+    "KLM-CK-HB-MH-006",
+    "Máy hàn 350FR2",
     "",
     "",
     "20/05/2025"
   ],
   [
     "130",
-    "KLM-CK-HT-MHS-036",
-    "Máy hàn 350FR2 (Số 7)",
+    "KLM-CK-HB-MH-007",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "131",
-    "KLM-CK-HT-MHS-037",
-    "Máy hàn 350FR2 (Số 8)",
+    "KLM-CK-HB-MH-008",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "132",
-    "KLM-CK-HT-MHS-038",
-    "Máy hàn 350FR2 (Số 9)",
+    "KLM-CK-HB-MH-009",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "133",
-    "KLM-CK-HT-MHS-039",
-    "Máy hàn 350FR2 (Số 10)",
+    "KLM-CK-HB-MH-010",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "134",
-    "KLM-CK-HT-MHS-040",
-    "Máy hàn 350FR2 (Số 11)",
+    "KLM-CK-HB-MH-011",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "135",
-    "KLM-CK-HT-MHS-041",
-    "Máy hàn 350FR2 (Số 12)",
+    "KLM-CK-HB-MH-012",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "136",
-    "KLM-CK-HT-MHS-042",
-    "Máy hàn 350FR2 (Số 13)",
+    "KLM-CK-HB-MH-013",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "137",
-    "KLM-CK-HT-MHS-043",
-    "Máy hàn 350FR2 (Số 14)",
+    "KLM-CK-HB-MH-014",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "138",
-    "KLM-CK-HT-MHS-044",
-    "Máy hàn 350FR2 (Số 15)",
+    "KLM-CK-HB-MH-015",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "139",
-    "KLM-CK-HT-MHS-045",
-    "Máy hàn 350FR2 (Số 16)",
+    "KLM-CK-HB-MH-016",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "140",
-    "KLM-CK-HT-MHS-046",
-    "Máy hàn 350FR2 (Số 17)",
+    "KLM-CK-HB-MH-017",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "141",
-    "KLM-CK-HT-MHS-047",
-    "Máy hàn 350FR2 (Số 18)",
+    "KLM-CK-HB-MH-018",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "142",
-    "KLM-CK-HT-MHS-048",
-    "Máy hàn 350FR2 (Số 19)",
+    "KLM-CK-HB-MH-019",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "143",
-    "KLM-CK-HT-MHS-049",
-    "Máy hàn 350FR2 (Số 20)",
+    "KLM-CK-HB-MH-020",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "144",
-    "KLM-CK-HT-MHS-050",
-    "Máy hàn 350FR2 (Số 21)",
+    "KLM-CK-HB-MH-021",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "145",
-    "KLM-CK-HT-MHS-051",
-    "Máy hàn 350FR2 (Số 22)",
+    "KLM-CK-HB-MH-022",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "146",
-    "KLM-CK-HT-MHS-052",
-    "Máy hàn 350FR2 (Số 23)",
+    "KLM-CK-HB-MH-023",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "147",
-    "KLM-CK-HT-MHS-053",
-    "Máy hàn 350FR2 (Số 24)",
+    "KLM-CK-HB-MH-024",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "148",
-    "KLM-CK-HT-MHS-054",
-    "Máy hàn 350FR2 (Số 25)",
+    "KLM-CK-HB-MH-025",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "149",
-    "KLM-CK-HT-MHS-055",
-    "Máy hàn 350FR2 (Số 26)",
+    "KLM-CK-HB-MH-026",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "150",
-    "KLM-CK-HT-MHS-056",
-    "Máy hàn 350FR2 (Số 27)",
+    "KLM-CK-HB-MH-027",
+    "Máy hàn 350FR2",
     "",
     "",
     "01/04/2026"
   ],
   [
     "151",
-    "KLM-CK-HT-MHS-001",
-    "Máy hàn 350FR2 (Số 28)",
+    "KLM-CK-HB-MH-028",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "152",
-    "KLM-CK-HT-MHS-002",
-    "Máy hàn 350FR2 (Số 29)",
+    "KLM-CK-HB-MH-029",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "153",
-    "KLM-CK-HT-MHS-003",
-    "Máy hàn 350FR2 (Số 30)",
+    "KLM-CK-HB-MH-030",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "154",
-    "KLM-CK-HT-MHS-004",
-    "Máy hàn 350FR2 (Số 31)",
+    "KLM-CK-HB-MH-031",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "155",
-    "KLM-CK-HT-MHS-005",
-    "Máy hàn 350FR2 (Số 32)",
+    "KLM-CK-HB-MH-032",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "156",
-    "KLM-CK-HT-MHS-006",
-    "Máy hàn 350FR2 (Số 33)",
+    "KLM-CK-HB-MH-033",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "157",
-    "KLM-CK-HT-MHS-007",
-    "Máy hàn 350FR2 (Số 34)",
+    "KLM-CK-HB-MH-034",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "158",
-    "KLM-CK-HB-MH-001",
-    "Máy hàn 350FR2 (Số 1)",
+    "KLM-CK-HB-MH-035",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "159",
-    "KLM-CK-HB-MH-002",
-    "Máy hàn 350FR2 (Số 2)",
+    "KLM-CK-HB-MH-036",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "160",
-    "KLM-CK-HB-MH-003",
-    "Máy hàn 350FR2 (Số 3)",
+    "KLM-CK-HB-MH-037",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "161",
-    "KLM-CK-HB-MH-004",
-    "Máy hàn 350FR2 (Số 4)",
+    "KLM-CK-HB-MH-038",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "162",
-    "KLM-CK-HB-MH-005",
-    "Máy hàn 350FR2 (Số 5)",
+    "KLM-CK-HB-MH-039",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "163",
-    "KLM-CK-HB-MH-006",
-    "Máy hàn 350FR2 (Số 6)",
+    "KLM-CK-HB-MH-040",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "164",
-    "KLM-CK-HB-MH-007",
-    "Máy hàn 350FR2 (Số 7)",
+    "KLM-CK-HB-MH-041",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "165",
-    "KLM-CK-HB-MH-008",
-    "Máy hàn 350FR2 (Số 8)",
+    "KLM-CK-HB-MH-042",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "166",
-    "KLM-CK-HB-MH-009",
-    "Máy hàn 350FR2 (Số 9)",
+    "KLM-CK-HB-MH-043",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "167",
-    "KLM-CK-HB-MH-010",
-    "Máy hàn 350FR2 (Số 10)",
+    "KLM-CK-HB-MH-044",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "168",
-    "KLM-CK-HB-MH-011",
-    "Máy hàn 350FR2 (Số 11)",
+    "KLM-CK-HB-MH-045",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "169",
-    "KLM-CK-HB-MH-012",
-    "Máy hàn 350FR2 (Số 12)",
+    "KLM-CK-HB-MH-046",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "170",
-    "KLM-CK-HB-MH-013",
-    "Máy hàn 350FR2 (Số 13)",
+    "KLM-CK-HB-MH-047",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "171",
-    "KLM-CK-HB-MH-014",
-    "Máy hàn 350FR2 (Số 14)",
+    "KLM-CK-HB-MH-048",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "172",
-    "KLM-CK-HB-MH-015",
-    "Máy hàn 350FR2 (Số 15)",
+    "KLM-CK-HB-MH-049",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "173",
-    "KLM-CK-HB-MH-016",
-    "Máy hàn 350FR2 (Số 16)",
+    "KLM-CK-HB-MH-050",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "174",
-    "KLM-CK-HB-MH-017",
-    "Máy hàn 350FR2 (Số 17)",
+    "KLM-CK-HB-MH-051",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "175",
-    "KLM-CK-HB-MH-018",
-    "Máy hàn 350FR2 (Số 18)",
+    "KLM-CK-HB-MH-052",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "176",
-    "KLM-CK-HB-MH-019",
-    "Máy hàn 350FR2 (Số 19)",
+    "KLM-CK-HB-MH-053",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "177",
-    "KLM-CK-HB-MH-020",
-    "Máy hàn 350FR2 (Số 20)",
+    "KLM-CK-HB-MH-054",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "178",
-    "KLM-CK-HB-MH-021",
-    "Máy hàn 350FR2 (Số 21)",
+    "KLM-CK-HB-MH-055",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "179",
-    "KLM-CK-HB-MH-022",
-    "Máy hàn 350FR2 (Số 22)",
+    "KLM-CK-HB-MH-056",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "180",
-    "KLM-CK-HB-MH-023",
-    "Máy hàn 350FR2 (Số 23)",
+    "KLM-CK-HB-MH-057",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "181",
-    "KLM-CK-HB-MH-024",
-    "Máy hàn 350FR2 (Số 24)",
+    "KLM-CK-HB-MH-058",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "182",
-    "KLM-CK-HB-MH-025",
-    "Máy hàn 350FR2 (Số 25)",
+    "KLM-CK-HB-MH-059",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "183",
-    "KLM-CK-HB-MH-026",
-    "Máy hàn 350FR2 (Số 26)",
+    "KLM-CK-HB-MH-060",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "184",
-    "KLM-CK-HB-MH-027",
-    "Máy hàn 350FR2 (Số 27)",
+    "KLM-CK-HB-MH-061",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "185",
-    "KLM-CK-HB-MH-028",
-    "Máy hàn 350FR2 (Số 28)",
+    "KLM-CK-HB-MH-062",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "186",
-    "KLM-CK-HB-MH-029",
-    "Máy hàn 350FR2 (Số 29)",
+    "KLM-CK-HB-MH-063",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "187",
-    "KLM-CK-HB-MH-030",
-    "Máy hàn 350FR2 (Số 30)",
+    "KLM-CK-HB-MH-064",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "188",
-    "KLM-CK-HB-MH-031",
-    "Máy hàn 350FR2 (Số 31)",
+    "KLM-CK-HB-MH-065",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "189",
-    "KLM-CK-HB-MH-032",
-    "Máy hàn 350FR2 (Số 32)",
+    "KLM-CK-HB-MH-066",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "190",
-    "KLM-CK-HB-MH-033",
-    "Máy hàn 350FR2 (Số 33)",
+    "KLM-CK-HB-MH-067",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "191",
-    "KLM-CK-HB-MH-034",
-    "Máy hàn 350FR2 (Số 34)",
+    "KLM-CK-HB-MH-068",
+    "Máy hàn 350FR2",
     "",
     "",
     ""
   ],
   [
     "192",
-    "KLM-CK-HB-MH-035",
-    "Máy hàn 350FR2 (Số 35)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "193",
-    "KLM-CK-HB-MH-036",
-    "Máy hàn 350FR2 (Số 36)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "194",
-    "KLM-CK-HB-MH-037",
-    "Máy hàn 350FR2 (Số 37)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "195",
-    "KLM-CK-HB-MH-038",
-    "Máy hàn 350FR2 (Số 38)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "196",
-    "KLM-CK-HB-MH-039",
-    "Máy hàn 350FR2 (Số 39)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "197",
-    "KLM-CK-HB-MH-040",
-    "Máy hàn 350FR2 (Số 40)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "198",
-    "KLM-CK-HB-MH-041",
-    "Máy hàn 350FR2 (Số 41)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "199",
-    "KLM-CK-HB-MH-042",
-    "Máy hàn 350FR2 (Số 42)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "200",
-    "KLM-CK-HB-MH-043",
-    "Máy hàn 350FR2 (Số 43)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "201",
-    "KLM-CK-HB-MH-044",
-    "Máy hàn 350FR2 (Số 44)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "202",
-    "KLM-CK-HB-MH-045",
-    "Máy hàn 350FR2 (Số 45)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "203",
-    "KLM-CK-HB-MH-046",
-    "Máy hàn 350FR2 (Số 46)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "204",
-    "KLM-CK-HB-MH-047",
-    "Máy hàn 350FR2 (Số 47)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "205",
-    "KLM-CK-HB-MH-048",
-    "Máy hàn 350FR2 (Số 48)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "206",
-    "KLM-CK-HB-MH-049",
-    "Máy hàn 350FR2 (Số 49)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "207",
-    "KLM-CK-HB-MH-050",
-    "Máy hàn 350FR2 (Số 50)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "208",
-    "KLM-CK-HB-MH-051",
-    "Máy hàn 350FR2 (Số 51)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "209",
-    "KLM-CK-HB-MH-052",
-    "Máy hàn 350FR2 (Số 52)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "210",
-    "KLM-CK-HB-MH-053",
-    "Máy hàn 350FR2 (Số 53)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "211",
-    "KLM-CK-HB-MH-054",
-    "Máy hàn 350FR2 (Số 54)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "212",
-    "KLM-CK-HB-MH-055",
-    "Máy hàn 350FR2 (Số 55)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "213",
-    "KLM-CK-HB-MH-056",
-    "Máy hàn 350FR2 (Số 56)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "214",
-    "KLM-CK-HB-MH-057",
-    "Máy hàn 350FR2 (Số 57)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "215",
-    "KLM-CK-HB-MH-058",
-    "Máy hàn 350FR2 (Số 58)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "216",
-    "KLM-CK-HB-MH-059",
-    "Máy hàn 350FR2 (Số 59)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "217",
-    "KLM-CK-HB-MH-060",
-    "Máy hàn 350FR2 (Số 60)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "218",
-    "KLM-CK-HB-MH-061",
-    "Máy hàn 350FR2 (Số 61)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "219",
-    "KLM-CK-HB-MH-062",
-    "Máy hàn 350FR2 (Số 62)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "220",
-    "KLM-CK-HB-MH-063",
-    "Máy hàn 350FR2 (Số 63)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "221",
-    "KLM-CK-HB-MH-064",
-    "Máy hàn 350FR2 (Số 64)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "222",
-    "KLM-CK-HB-MH-065",
-    "Máy hàn 350FR2 (Số 65)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "223",
-    "KLM-CK-HB-MH-066",
-    "Máy hàn 350FR2 (Số 66)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "224",
-    "KLM-CK-HB-MH-067",
-    "Máy hàn 350FR2 (Số 67)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "225",
-    "KLM-CK-HB-MH-068",
-    "Máy hàn 350FR2 (Số 68)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "226",
     "KLM-CK-HT-PLM-001",
     "Máy cắt plasma cầm tay Hypertherm, Model Powermax105",
     "",
@@ -1808,7 +1536,7 @@
     ""
   ],
   [
-    "227",
+    "193",
     "KLM-CK-HT-PLM-002",
     "Máy cắt Plasma - Powermax 45XP",
     "",
@@ -1816,7 +1544,7 @@
     ""
   ],
   [
-    "228",
+    "194",
     "KLM-CK-HT-PLM-003",
     "Máy cắt Plasma - Powermax 45 SYNC",
     "",
@@ -1824,7 +1552,7 @@
     ""
   ],
   [
-    "229",
+    "195",
     "KLM-CK-HT-PLM-004",
     "Máy cắt Plasma - Powermax 45 SYNC",
     "",
@@ -1832,7 +1560,7 @@
     ""
   ],
   [
-    "230",
+    "196",
     "KLM-CK-HT-MH-001",
     "Máy hàn TIG",
     "",
@@ -1840,247 +1568,247 @@
     "24/11/2026"
   ],
   [
-    "231",
-    "KLM-CK-HB-MHS-001",
-    "Máy hàn 350RX1 (Số 1)",
+    "197",
+    "KLM-CK-HB-MH-107",
+    "Máy hàn 350RX1",
     "",
     "",
     "26/04/2025"
   ],
   [
-    "232",
-    "KLM-CK-HB-MHS-002",
-    "Máy hàn 350RX1 (Số 2)",
+    "198",
+    "KLM-CK-HB-MH-108",
+    "Máy hàn 350RX1",
     "",
     "",
     "26/04/2025"
   ],
   [
-    "233",
-    "KLM-CK-HB-MHS-003",
-    "Máy hàn 350RX1 (Số 3)",
+    "199",
+    "KLM-CK-HB-MH-109",
+    "Máy hàn 350RX1",
     "",
     "",
     "26/04/2025"
   ],
   [
-    "234",
-    "KLM-CK-HB-MHS-004",
-    "Máy hàn 350RX1 (Số 4)",
+    "200",
+    "KLM-CK-HB-MH-110",
+    "Máy hàn 350RX1",
     "",
     "",
     "26/04/2025"
   ],
   [
-    "235",
-    "KLM-CK-HB-MHS-005",
-    "Máy hàn 350RX1 (Số 5)",
+    "201",
+    "KLM-CK-HB-MH-111",
+    "Máy hàn 350RX1",
     "",
     "",
     "26/04/2025"
   ],
   [
-    "236",
-    "KLM-CK-HB-MHS-006",
-    "Máy hàn 350RX1 (Số 6)",
+    "202",
+    "KLM-CK-HB-MH-112",
+    "Máy hàn 350RX1",
     "",
     "",
     "26/04/2025"
   ],
   [
-    "237",
-    "KLM-CK-HB-MHS-007",
-    "Máy hàn 350RX1 (Số 7)",
+    "203",
+    "KLM-CK-HB-MH-113",
+    "Máy hàn 350RX1",
     "",
     "",
     "26/04/2025"
   ],
   [
-    "238",
-    "KLM-CK-HB-MHS-008",
-    "Máy hàn 350RX1 (Số 8)",
+    "204",
+    "KLM-CK-HB-MH-114",
+    "Máy hàn 350RX1",
     "",
     "",
     "26/04/2025"
   ],
   [
-    "239",
-    "KLM-CK-HB-MHS-009",
-    "Máy hàn 350RX1 (Số 9)",
+    "205",
+    "KLM-CK-HB-MH-115",
+    "Máy hàn 350RX1",
     "",
     "",
     "26/04/2025"
   ],
   [
-    "240",
-    "KLM-CK-HB-MHS-010",
-    "Máy hàn 350RX1 (Số 10)",
+    "206",
+    "KLM-CK-HB-MH-116",
+    "Máy hàn 350RX1",
     "",
     "",
     "10/08/2024"
   ],
   [
-    "241",
-    "KLM-CK-HB-MHS-011",
-    "Máy hàn 350RX1 (Số 11)",
+    "207",
+    "KLM-CK-HB-MH-117",
+    "Máy hàn 350RX1",
     "",
     "",
     "10/08/2024"
   ],
   [
-    "242",
-    "KLM-CK-HB-MHS-018",
-    "Máy hàn 350RX1 (Số 12)",
+    "208",
+    "KLM-CK-HB-MH-118",
+    "Máy hàn 350RX1",
     "",
     "",
     "10/08/2024"
   ],
   [
-    "243",
-    "KLM-CK-HB-MHS-019",
-    "Máy hàn 350RX1 (Số 13)",
+    "209",
+    "KLM-CK-HB-MH-119",
+    "Máy hàn 350RX1",
     "",
     "",
     "10/08/2024"
   ],
   [
-    "244",
-    "KLM-CK-HB-MHS-020",
-    "Máy hàn 350RX1 (Số 14)",
+    "210",
+    "KLM-CK-HB-MH-120",
+    "Máy hàn 350RX1",
     "",
     "",
     "10/08/2024"
   ],
   [
-    "245",
-    "KLM-CK-HB-MHS-021",
-    "Máy hàn 350RX1 (Số 15)",
+    "211",
+    "KLM-CK-HB-MH-121",
+    "Máy hàn 350RX1",
     "",
     "",
     "10/08/2024"
   ],
   [
-    "246",
-    "KLM-CK-HB-MHS-022",
-    "Máy hàn 350RX1 (Số 6)",
+    "212",
+    "KLM-CK-HB-MH-122",
+    "Máy hàn 350RX1",
     "",
     "",
     "10/08/2024"
   ],
   [
-    "247",
-    "KLM-CK-HB-MHS-023",
-    "Máy hàn 350RX1 (Số 17)",
+    "213",
+    "KLM-CK-HB-MH-123",
+    "Máy hàn 350RX1",
     "",
     "",
     "10/08/2024"
   ],
   [
-    "248",
-    "KLM-CK-HB-MHS-024",
-    "Máy hàn 350RX1 (Số 18)",
+    "214",
+    "KLM-CK-HB-MH-124",
+    "Máy hàn 350RX1",
     "",
     "",
     "10/08/2024"
   ],
   [
-    "249",
-    "KLM-CK-HB-MHS-025",
-    "Máy hàn 350RX1 (Số 19)",
+    "215",
+    "KLM-CK-HB-MH-125",
+    "Máy hàn 350RX1",
     "",
     "",
     "26/04/2025"
   ],
   [
-    "250",
-    "KLM-CK-HB-MHS-026",
-    "Máy hàn 350RX1 (Số 20)",
+    "216",
+    "KLM-CK-HB-MH-126",
+    "Máy hàn 350RX1",
     "",
     "",
     "10/08/2024"
   ],
   [
-    "251",
-    "KLM-CK-HB-MHS-027",
-    "Máy hàn 350RX1 (Số 21)",
+    "217",
+    "KLM-CK-HB-MH-127",
+    "Máy hàn 350RX1",
     "",
     "",
     "20/05/2025"
   ],
   [
-    "252",
-    "KLM-CK-HB-MHS-028",
-    "Máy hàn 350RX1 (Số 22)",
+    "218",
+    "KLM-CK-HB-MH-128",
+    "Máy hàn 350RX1",
     "",
     "",
     "10/08/2024"
   ],
   [
-    "253",
-    "KLM-CK-HB-MHS-029",
-    "Máy hàn 350RX1 (Số 23)",
+    "219",
+    "KLM-CK-HB-MH-129",
+    "Máy hàn 350RX1",
     "",
     "",
     "10/08/2024"
   ],
   [
-    "254",
-    "KLM-CK-HB-MHS-030",
-    "Máy hàn 350RX1 (Số 24)",
+    "220",
+    "KLM-CK-HB-MH-130",
+    "Máy hàn 350RX1",
     "",
     "",
     "26/04/2025"
   ],
   [
-    "255",
-    "KLM-CK-HB-MHS-031",
-    "Máy hàn 350RX1 (Số 25)",
+    "221",
+    "KLM-CK-HB-MH-131",
+    "Máy hàn 350RX1",
     "",
     "",
     "26/04/2025"
   ],
   [
-    "256",
-    "KLM-CK-HB-MHS-032",
-    "Máy hàn 350RX1 (Số 26)",
+    "222",
+    "KLM-CK-HB-MH-132",
+    "Máy hàn 350RX1",
     "",
     "",
     "10/08/2024"
   ],
   [
-    "257",
-    "KLM-CK-HB-MHS-033",
-    "Máy hàn 350RX1 (Số 27)",
+    "223",
+    "KLM-CK-HB-MH-133",
+    "Máy hàn 350RX1",
     "",
     "",
     "26/04/2025"
   ],
   [
-    "258",
-    "KLM-CK-HB-MHS-034",
-    "Máy hàn 350RX1 (Số 28)",
+    "224",
+    "KLM-CK-HB-MH-134",
+    "Máy hàn 350RX1",
     "",
     "",
     "20/05/2025"
   ],
   [
-    "259",
-    "KLM-CK-HB-MHS-035",
-    "Máy hàn 350RX1 (Số 29)",
+    "225",
+    "KLM-CK-HB-MH-135",
+    "Máy hàn 350RX1",
     "",
     "",
     "26/04/2025"
   ],
   [
-    "260",
-    "KLM-CK-HB-MHS-036",
-    "Máy hàn 350RX1 (Số 30)",
+    "226",
+    "KLM-CK-HB-MH-136",
+    "Máy hàn 350RX1",
     "",
     "",
     ""
   ],
   [
-    "261",
+    "227",
     "KLM-CK-HB-MHE-001",
     "Máy hàn ecu",
     "",
@@ -2088,287 +1816,239 @@
     "03/11/2026"
   ],
   [
-    "262",
+    "228",
     "KLM-CK-HB-MHE-002",
-    "Máy hàn Ecu (1)",
+    "Máy hàn Ecu",
     "",
     "",
     ""
   ],
   [
-    "263",
+    "229",
     "KLM-CK-HB-MHE-003",
-    "Máy hàn Ecu (2)",
+    "Máy hàn Ecu",
     "",
     "",
     ""
   ],
   [
-    "264",
+    "230",
     "KLM-CK-HB-MHE-004",
-    "Máy hàn Ecu (3)",
+    "Máy hàn Ecu",
     "",
     "",
     ""
   ],
   [
-    "265",
+    "231",
     "KLM-CK-HB-MHT-001",
-    "Máy hàn TIG AC/DC (Số 1)",
+    "Máy hàn TIG AC/DC",
     "",
     "",
     ""
   ],
   [
-    "266",
+    "232",
     "KLM-CK-HB-MHT-002",
-    "Máy hàn TIG AC/DC (Số 2)",
+    "Máy hàn TIG AC/DC",
     "",
     "",
     ""
   ],
   [
-    "267",
-    "KLM-CK-HB-MHT-003",
-    "Máy hàn TIG AC/DC (Số 3)",
+    "233",
+    "KLM-CK-HT-MHT-003",
+    "Máy hàn TIG AC/DC",
     "",
     "",
     ""
   ],
   [
-    "268",
-    "KLM-CK-HB-MHT-004",
-    "Máy hàn TIG AC/DC (Số 4)",
+    "234",
+    "KLM-CK-HT-MHT-004",
+    "Máy hàn TIG AC/DC",
     "",
     "",
     ""
   ],
   [
-    "269",
-    "KLM-CK-HB-MHT-005",
-    "Máy hàn TIG AC/DC (Số 5)",
+    "235",
+    "KLM-CK-HT-MHT-005",
+    "Máy hàn TIG AC/DC",
     "",
     "",
     ""
   ],
   [
-    "270",
-    "KLM-CK-HB-MHT-006",
-    "Máy hàn TIG AC/DC (Số 6)",
+    "236",
+    "KLM-CK-HT-MHT-006",
+    "Máy hàn TIG AC/DC",
     "",
     "",
     ""
   ],
   [
-    "271",
+    "237",
     "KLM-CK-HB-MHL-001",
-    "Máy hàn laser TY-H2000HS (Số 1)",
+    "Máy hàn laser TY-H2000HS",
     "",
     "",
     ""
   ],
   [
-    "272",
+    "238",
     "KLM-CK-HB-MHL-002",
-    "Máy hàn laser TY-H2000HS (Số 2)",
+    "Máy hàn laser TY-H2000HS",
     "",
     "",
     ""
   ],
   [
-    "273",
+    "239",
     "KLM-CK-HB-MHL-003",
-    "Máy hàn laser KLASSY GMW2000 (Số 3)",
+    "Máy hàn laser KLASSY GMW2000",
     "",
     "",
     ""
   ],
   [
-    "274",
+    "240",
     "KLM-CK-HB-MHL-004",
-    "Máy hàn laser KLASSY GMW3000 (Số 4)",
+    "Máy hàn laser KLASSY GMW3000",
     "",
     "",
     ""
   ],
   [
-    "275",
+    "241",
     "KLM-CK-HB-MHL-005",
-    "Máy hàn laser KLASSY KLW1500W (Số 5)",
+    "Máy hàn laser KLASSY KLW1500W",
     "",
     "",
     ""
   ],
   [
-    "276",
+    "242",
     "KLM-CK-HB-MHL-006",
-    "Máy hàn laser KLASSY KLW1500W (Số 6)",
+    "Máy hàn laser KLASSY KLW1500W",
     "",
     "",
     ""
   ],
   [
-    "277",
+    "243",
     "KLM-CK-HB-MHL-007",
-    "Máy hàn laser KLASSY KLW1500W (Số 7)",
+    "Máy hàn laser KLASSY KLW1500W",
     "",
     "",
     ""
   ],
   [
-    "278",
+    "244",
     "KLM-CK-HB-MHL-008",
-    "Máy hàn laser KLASSY KLW1500W (Số 8)",
+    "Máy hàn laser KLASSY KLW1500W",
     "",
     "",
     ""
   ],
   [
-    "279",
+    "245",
     "KLM-CK-HB-MHL-009",
-    "Máy hàn laser KLASSY KLW1500W (Số 9)",
+    "Máy hàn laser KLASSY KLW1500W",
     "",
     "",
     ""
   ],
   [
-    "280",
+    "246",
     "KLM-CK-HB-MHL-010",
-    "Máy hàn laser KLASSY KLW1500W (Số 10)",
+    "Máy hàn laser KLASSY KLW1500W",
     "",
     "",
     ""
   ],
   [
-    "281",
+    "247",
     "KLM-CK-HB-MHL-011",
-    "Máy hàn laser KLASSY KLW1500W (Số 11)",
+    "Máy hàn laser KLASSY KLW1500W",
     "",
     "",
     ""
   ],
   [
-    "282",
+    "248",
     "KLM-CK-HB-MHL-012",
-    "Máy hàn laser KLASSY KLW1500W (Số 12)",
+    "Máy hàn laser KLASSY KLW1500W",
     "",
     "",
     ""
   ],
   [
-    "283",
+    "249",
     "KLM-CK-HB-MHL-013",
-    "Máy hàn laser KLASSY KLW1500W (Số 13)",
+    "Máy hàn laser KLASSY KLW1500W",
     "",
     "",
     ""
   ],
   [
-    "284",
+    "250",
     "KLM-CK-HB-MHL-014",
-    "Máy hàn laser KLASSY KLW1500W (Số 14)",
+    "Máy hàn laser KLASSY KLW1500W",
     "",
     "",
     ""
   ],
   [
-    "285",
+    "251",
     "KLM-CK-HB-MHL-015",
-    "Máy hàn laser KLASSY KLW1500W (Số 15)",
+    "Máy hàn laser KLASSY KLW1500W",
     "",
     "",
     ""
   ],
   [
-    "286",
+    "252",
     "KLM-CK-HT-MHL-016",
-    "Máy hàn laser KLASSY KLW1500W (Số 16)",
+    "Máy hàn laser KLASSY KLW1500W",
     "",
     "",
     ""
   ],
   [
-    "287",
+    "253",
     "KLM-CK-HT-MHL-001",
-    "Máy hàn laser KLASSY KLW1500W (Số 1)",
+    "Máy hàn laser KLASSY KLW1500W",
     "",
     "",
     ""
   ],
   [
-    "288",
+    "254",
     "KLM-CK-HT-MHL-002",
-    "Máy hàn laser KLASSY KLW1500W (Số 2)",
+    "Máy hàn laser KLASSY KLW1500W",
     "",
     "",
     ""
   ],
   [
-    "289",
+    "255",
     "KLM-CK-HT-MHL-003",
-    "Máy hàn laser KLASSY KLW1500W (Số 3)",
+    "Máy hàn laser KLASSY KLW1500W",
     "",
     "",
     ""
   ],
   [
-    "290",
+    "256",
     "KLM-CK-HT-MHL-004",
-    "Máy hàn laser KLASSY KLW1500W (Số 4)",
+    "Máy hàn laser KLASSY KLW1500W",
     "",
     "",
     ""
   ],
   [
-    "291",
-    "KLM-CK-HT-MHL-005",
-    "Máy hàn laser KLASSY KLW1500W (Số 5)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "292",
-    "KLM-CK-HT-MHL-006",
-    "Máy hàn laser KLASSY KLW1500W (Số 6)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "293",
-    "KLM-CK-HT-MHL-007",
-    "Máy hàn laser KLASSY KLW1500W (Số 7)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "294",
-    "KLM-CK-HT-MHL-008",
-    "Máy hàn laser KLASSY KLW1500W (Số 8)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "295",
-    "KLM-CK-HT-MHL-009",
-    "Máy hàn laser KLASSY KLW1500W (Số 9)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "296",
-    "KLM-CK-HT-MHL-010",
-    "Máy hàn laser KLASSY KLW1500W (Số 10)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "297",
+    "257",
     "KLM-CK-HB-MKB-005",
     "Máy khoan bàn KSD-360",
     "",
@@ -2376,7 +2056,7 @@
     "15/08/2024"
   ],
   [
-    "298",
+    "258",
     "KLM-CK-HB-MKB-006",
     "Máy khoan bàn KSD-360",
     "",
@@ -2384,7 +2064,7 @@
     "15/08/2024"
   ],
   [
-    "299",
+    "259",
     "KLM-CK-HB-MKB-007",
     "Máy khoan bàn KSD-360",
     "",
@@ -2392,7 +2072,7 @@
     "15/08/2024"
   ],
   [
-    "300",
+    "260",
     "KLM-CK-HB-MCN-001",
     "Máy cắt nhôm CNC",
     "",
@@ -2400,607 +2080,527 @@
     "15/08/2026"
   ],
   [
-    "301",
+    "261",
     "KLM-CK-HB-RBH-001",
-    "Hệ thống Robot hàn cốp nhôm và jig hàn",
+    "Hệ thống Robot hàn và jig hàn",
     "",
     "",
     "27/09/2026"
+  ],
+  [
+    "262",
+    "KLM-CK-HB-MHN-001",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "263",
+    "KLM-CK-HB-MHN-002",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "264",
+    "KLM-CK-HB-MHN-003",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "265",
+    "KLM-CK-HB-MHN-004",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "266",
+    "KLM-CK-HB-MHN-005",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "267",
+    "KLM-CK-HB-MHN-006",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "268",
+    "KLM-CK-HB-MHN-007",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "269",
+    "KLM-CK-HB-MHN-008",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "270",
+    "KLM-CK-HB-MHN-009",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "271",
+    "KLM-CK-HB-MHN-010",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "272",
+    "KLM-CK-HB-MHN-011",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "20/05/2025"
+  ],
+  [
+    "273",
+    "KLM-CK-HB-MHN-012",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "274",
+    "KLM-CK-HB-MHN-013",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "275",
+    "KLM-CK-HB-MHN-014",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "20/05/2025"
+  ],
+  [
+    "276",
+    "KLM-CK-HB-MHN-015",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "277",
+    "KLM-CK-HB-MHN-016",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "278",
+    "KLM-CK-HB-MHN-017",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "20/05/2025"
+  ],
+  [
+    "279",
+    "KLM-CK-HB-MHN-018",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "280",
+    "KLM-CK-HB-MHN-019",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "20/05/2025"
+  ],
+  [
+    "281",
+    "KLM-CK-HB-MHN-020",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "20/05/2025"
+  ],
+  [
+    "282",
+    "KLM-CK-HB-MHN-021",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "283",
+    "KLM-CK-HB-MHN-022",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "284",
+    "KLM-CK-HB-MHN-023",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "10/08/2024"
+  ],
+  [
+    "285",
+    "KLM-CK-HB-MHN-024",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "20/05/2025"
+  ],
+  [
+    "286",
+    "KLM-CK-HB-MHN-025",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    "20/05/2025"
+  ],
+  [
+    "287",
+    "KLM-CK-HB-MHN-026",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "288",
+    "KLM-CK-HB-MHN-027",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "289",
+    "KLM-CK-HB-MHN-028",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "290",
+    "KLM-CK-HB-MHN-029",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "291",
+    "KLM-CK-HB-MHN-030",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "292",
+    "KLM-CK-HB-MHN-031",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "293",
+    "KLM-CK-HB-MHN-032",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "294",
+    "KLM-CK-HB-MHN-033",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "295",
+    "KLM-CK-HB-MHN-034",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "296",
+    "KLM-CK-HB-MHN-035",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "297",
+    "KLM-CK-HB-MHN-036",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "298",
+    "KLM-CK-HB-MHN-037",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "299",
+    "KLM-CK-HB-MHN-038",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "300",
+    "KLM-CK-HB-MHN-039",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "301",
+    "KLM-CK-HB-MHN-040",
+    "Máy hàn nhôm 350FD2",
+    "",
+    "",
+    ""
   ],
   [
     "302",
-    "KLM-CK-HB-MHN-001",
-    "Máy hàn nhôm 350FD2 (Số 1)",
+    "KLM-CK-HB-MHN-041",
+    "Máy hàn nhôm 350FD2",
     "",
     "",
-    "10/08/2024"
+    ""
   ],
   [
     "303",
-    "KLM-CK-HB-MHN-002",
-    "Máy hàn nhôm 350FD2 (Số 2)",
+    "KLM-CK-HB-MHN-042",
+    "Máy hàn nhôm 350FD2",
     "",
     "",
-    "10/08/2024"
+    ""
   ],
   [
     "304",
-    "KLM-CK-HB-MHN-003",
-    "Máy hàn nhôm 350FD2 (Số 3)",
+    "KLM-CK-HB-MHN-043",
+    "Máy hàn nhôm 350FD2",
     "",
     "",
-    "10/08/2024"
+    ""
   ],
   [
     "305",
-    "KLM-CK-HB-MHN-004",
-    "Máy hàn nhôm 350FD2 (Số 4)",
+    "KLM-CK-HB-MHN-044",
+    "Máy hàn nhôm 350FD2",
     "",
     "",
-    "10/08/2024"
+    ""
   ],
   [
     "306",
-    "KLM-CK-HB-MHN-005",
-    "Máy hàn nhôm 350FD2 (Số 5)",
+    "KLM-CK-HB-MHN-045",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "10/08/2024"
+    ""
   ],
   [
     "307",
-    "KLM-CK-HB-MHN-006",
-    "Máy hàn nhôm 350FD2 (Số 6)",
+    "KLM-CK-HB-MHN-046",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "10/08/2024"
+    ""
   ],
   [
     "308",
-    "KLM-CK-HB-MHN-007",
-    "Máy hàn nhôm 350FD2 (Số 7)",
+    "KLM-CK-HB-MHN-047",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "10/08/2024"
+    ""
   ],
   [
     "309",
-    "KLM-CK-HB-MHN-008",
-    "Máy hàn nhôm 350FD2 (Số 8)",
+    "KLM-CK-HB-MHN-048",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "10/08/2024"
+    ""
   ],
   [
     "310",
-    "KLM-CK-HB-MHN-009",
-    "Máy hàn nhôm 350FD2 (Số 9)",
+    "KLM-CK-HB-MHN-049",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "10/08/2024"
+    ""
   ],
   [
     "311",
-    "KLM-CK-HB-MHN-010",
-    "Máy hàn nhôm 350FD2 (Số 10)",
+    "KLM-CK-HB-MHN-050",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "10/08/2024"
+    ""
   ],
   [
     "312",
-    "KLM-CK-HB-MHN-011",
-    "Máy hàn nhôm 350FD2 (Số 11)",
+    "KLM-CK-HB-MHN-051",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "20/05/2025"
+    ""
   ],
   [
     "313",
-    "KLM-CK-HB-MHN-012",
-    "Máy hàn nhôm 350FD2 (Số 12)",
+    "KLM-CK-HB-MHN-052",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "10/08/2024"
+    ""
   ],
   [
     "314",
-    "KLM-CK-HB-MHN-013",
-    "Máy hàn nhôm 350FD2 (Số 13)",
+    "KLM-CK-HB-MHN-053",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "10/08/2024"
+    ""
   ],
   [
     "315",
-    "KLM-CK-HB-MHN-014",
-    "Máy hàn nhôm 350FD2 (Số 14)",
+    "KLM-CK-HB-MHN-054",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "20/05/2025"
+    ""
   ],
   [
     "316",
-    "KLM-CK-HB-MHN-015",
-    "Máy hàn nhôm 350FD2 (Số 15)",
+    "KLM-CK-HB-MHN-055",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "10/08/2024"
+    ""
   ],
   [
     "317",
-    "KLM-CK-HB-MHN-016",
-    "Máy hàn nhôm 350FD2 (Số 16)",
+    "KLM-CK-HB-MHN-056",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "10/08/2024"
+    ""
   ],
   [
     "318",
-    "KLM-CK-HB-MHN-017",
-    "Máy hàn nhôm 350FD2 (Số 17)",
+    "KLM-CK-HB-MHN-057",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "20/05/2025"
+    ""
   ],
   [
     "319",
-    "KLM-CK-HB-MHN-018",
-    "Máy hàn nhôm 350FD2 (Số 18)",
+    "KLM-CK-HB-MHN-058",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "10/08/2024"
+    ""
   ],
   [
     "320",
-    "KLM-CK-HB-MHN-019",
-    "Máy hàn nhôm 350FD2 (Số 19)",
+    "KLM-CK-HB-MHN-059",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "20/05/2025"
+    ""
   ],
   [
     "321",
-    "KLM-CK-HB-MHN-020",
-    "Máy hàn nhôm 350FD2 (Số 20)",
+    "KLM-CK-HB-MHN-060",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "20/05/2025"
+    ""
   ],
   [
     "322",
-    "KLM-CK-HB-MHN-021",
-    "Máy hàn nhôm 350FD2 (Số 21)",
+    "KLM-CK-HB-MHN-061",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "10/08/2024"
+    ""
   ],
   [
     "323",
-    "KLM-CK-HB-MHN-022",
-    "Máy hàn nhôm 350FD2 (Số 22)",
+    "KLM-CK-HB-MHN-062",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
-    "10/08/2024"
+    ""
   ],
   [
     "324",
-    "KLM-CK-HB-MHN-023",
-    "Máy hàn nhôm 350FD2 (Số 23)",
+    "KLM-CK-HB-RBH-002",
+    "Hệ thống robot Hàn và ray trượt",
     "",
     "",
-    "10/08/2024"
+    "27/09/2026"
   ],
   [
     "325",
-    "KLM-CK-HB-MHN-024",
-    "Máy hàn nhôm 350FD2 (Số 24)",
+    "KLM-CK-HB-RBH-003",
+    "Hệ thống robot Hàn và ray trượt",
     "",
     "",
-    "20/05/2025"
+    "27/09/2026"
   ],
   [
     "326",
-    "KLM-CK-HB-MHN-025",
-    "Máy hàn nhôm 350FD2 (Số 25)",
-    "",
-    "",
-    "20/05/2025"
-  ],
-  [
-    "327",
-    "KLM-CK-HB-MHN-026",
-    "Máy hàn nhôm 350FD2 (Số 26)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "328",
-    "KLM-CK-HB-MHN-027",
-    "Máy hàn nhôm 350FD2 (Số 27)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "329",
-    "KLM-CK-HB-MHN-028",
-    "Máy hàn nhôm 350FD2 (Số 28)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "330",
-    "KLM-CK-HB-MHN-029",
-    "Máy hàn nhôm 350FD2 (Số 29)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "331",
-    "KLM-CK-HB-MHN-030",
-    "Máy hàn nhôm 350FD2 (Số 30)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "332",
-    "KLM-CK-HB-MHN-031",
-    "Máy hàn nhôm 350FD2 (Số 31)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "333",
-    "KLM-CK-HB-MHN-032",
-    "Máy hàn nhôm 350FD2 (Số 32)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "334",
-    "KLM-CK-HB-MHN-033",
-    "Máy hàn nhôm 350FD2 (Số 33)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "335",
-    "KLM-CK-HB-MHN-034",
-    "Máy hàn nhôm 350FD2 (Số 34)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "336",
-    "KLM-CK-HB-MHN-035",
-    "Máy hàn nhôm 350FD2 (Số 35)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "337",
-    "KLM-CK-HB-MHN-036",
-    "Máy hàn nhôm 350FD2 (Số 36)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "338",
-    "KLM-CK-HB-MHN-037",
-    "Máy hàn nhôm 350FD2 (Số 37)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "339",
-    "KLM-CK-HB-MHN-038",
-    "Máy hàn nhôm 350FD2 (Số 38)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "340",
-    "KLM-CK-HB-MHN-039",
-    "Máy hàn nhôm 350FD2 (Số 39)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "341",
-    "KLM-CK-HB-MHN-040",
-    "Máy hàn nhôm 350FD2 (Số 40)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "342",
-    "KLM-CK-HB-MHN-041",
-    "Máy hàn nhôm 350FD2 (Số 41)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "343",
-    "KLM-CK-HB-MHN-042",
-    "Máy hàn nhôm 350FD2 (Số 42)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "344",
-    "KLM-CK-HB-MHN-043",
-    "Máy hàn nhôm 350FD2 (Số 43)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "345",
-    "KLM-CK-HB-MHN-044",
-    "Máy hàn nhôm 350FD2 (Số 44)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "346",
-    "KLM-CK-HB-MHN-045",
-    "Máy hàn nhôm 400VP1 (Số 1)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "347",
-    "KLM-CK-HB-MHN-046",
-    "Máy hàn nhôm 400VP1 (Số 2)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "348",
-    "KLM-CK-HB-MHN-047",
-    "Máy hàn nhôm 400VP1 (Số 3)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "349",
-    "KLM-CK-HB-MHN-048",
-    "Máy hàn nhôm 400VP1 (Số 4)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "350",
-    "KLM-CK-HB-MHN-049",
-    "Máy hàn nhôm 400VP1 (Số 5)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "351",
-    "KLM-CK-HB-MHN-050",
-    "Máy hàn nhôm 400VP1 (Số 6)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "352",
-    "KLM-CK-HB-MHN-051",
-    "Máy hàn nhôm 400VP1 (Số 7)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "353",
-    "KLM-CK-HB-MHN-052",
-    "Máy hàn nhôm 400VP1 (Số 8)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "354",
-    "KLM-CK-HB-MHN-053",
-    "Máy hàn nhôm 400VP1 (Số 9)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "355",
-    "KLM-CK-HB-MHN-054",
-    "Máy hàn nhôm 400VP1 (Số 10)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "356",
-    "KLM-CK-HB-MHN-055",
-    "Máy hàn nhôm 400VP1 (Số 11)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "357",
-    "KLM-CK-HB-MHN-056",
-    "Máy hàn nhôm 400VP1 (Số 12)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "358",
-    "KLM-CK-HB-MHN-057",
-    "Máy hàn nhôm 400VP1 (Số 13)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "359",
-    "KLM-CK-HB-MHN-058",
-    "Máy hàn nhôm 400VP1 (Số 14)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "360",
-    "KLM-CK-HB-MHN-059",
-    "Máy hàn nhôm 400VP1 (Số 15)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "361",
-    "KLM-CK-HB-MHN-060",
-    "Máy hàn nhôm 400VP1 (Số 16)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "362",
-    "KLM-CK-HB-MHN-061",
-    "Máy hàn nhôm 400VP1 (Số 17)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "363",
-    "KLM-CK-HB-MHN-062",
-    "Máy hàn nhôm 400VP1 (Số 18)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "364",
-    "KLM-CK-HB-MHN-063",
-    "Máy hàn nhôm 400VP1 (Số 19)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "365",
-    "KLM-CK-HB-MHN-064",
-    "Máy hàn nhôm 400VP1 (Số 20)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "366",
-    "KLM-CK-HB-MHN-065",
-    "Máy hàn nhôm 400VP1 (Số 21)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "367",
-    "KLM-CK-HB-MHN-066",
-    "Máy hàn nhôm 400VP1 (Số 22)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "368",
-    "KLM-CK-HB-MHN-067",
-    "Máy hàn nhôm 400VP1 (Số 23)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "369",
-    "KLM-CK-HB-MHN-068",
-    "Máy hàn nhôm 400VP1 (Số 24)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "370",
-    "KLM-CK-HB-MHN-069",
-    "Máy hàn nhôm 400VP1 (Số 25)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "371",
-    "KLM-CK-HB-MHN-070",
-    "Máy hàn nhôm 400VP1 (Số 26)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "372",
-    "KLM-CK-HB-MHN-071",
-    "Máy hàn nhôm 400VP1 (Số 27)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "373",
-    "KLM-CK-HB-MHN-072",
-    "Máy hàn nhôm 400VP1 (Số 28)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "374",
-    "KLM-CK-HB-RBH-002",
-    "Hệ thống robot Hàn và ray trượt (Số 1)",
-    "",
-    "",
-    "27/09/2026"
-  ],
-  [
-    "375",
-    "KLM-CK-HB-RBH-003",
-    "Hệ thống robot Hàn và ray trượt (Số 2)",
-    "",
-    "",
-    "27/09/2026"
-  ],
-  [
-    "376",
     "KLM-CK-HB-RBH-004",
     "Robot Active tawers TM-1800WGIII",
     "",
@@ -3008,23 +2608,7 @@
     "29/09/2026"
   ],
   [
-    "377",
-    "KLM-CK-HB-JIG-003",
-    "Bộ mâm quay 2 tấn",
-    "",
-    "",
-    ""
-  ],
-  [
-    "378",
-    "KLM-CK-HB-JIG-004",
-    "Bộ mâm quay 2 tấn",
-    "",
-    "",
-    ""
-  ],
-  [
-    "379",
+    "327",
     "KLM-CK-HB-JIG-001",
     "Đồ gá (jig) áo cốp",
     "",
@@ -3032,7 +2616,7 @@
     ""
   ],
   [
-    "380",
+    "328",
     "KLM-CK-HB-JIG-002",
     "Đồ gá (jig) khung cốp",
     "",
@@ -3040,127 +2624,7 @@
     ""
   ],
   [
-    "381",
-    "KLM-CK-HB-JIG-005",
-    "Jig chi tiết rời mảng chassi GI26-3 JIG-CS 03",
-    "",
-    "",
-    ""
-  ],
-  [
-    "382",
-    "KLM-CK-HB-JIG-006",
-    "Jig chi tiết rời mảng chassi GI26-3 JIG-CS 04",
-    "",
-    "",
-    ""
-  ],
-  [
-    "383",
-    "KLM-CK-HB-JIG-007",
-    "Jig chi tiết rời mảng chassi GI26-3 JIG-CS 05",
-    "",
-    "",
-    ""
-  ],
-  [
-    "384",
-    "KLM-CK-HB-JIG-008",
-    "Jig chi tiết rời mảng chassi GI26-3 JIG-CS 06",
-    "",
-    "",
-    ""
-  ],
-  [
-    "385",
-    "KLM-CK-HB-JIG-009",
-    "Jig chi tiết rời mảng chassi GI26-3 JIG-CS 07",
-    "",
-    "",
-    ""
-  ],
-  [
-    "386",
-    "KLM-CK-HB-JIG-010",
-    "Jig chi tiết rời mảng chassi GI26-3 JIG-CS 08",
-    "",
-    "",
-    ""
-  ],
-  [
-    "387",
-    "KLM-CK-HB-JIG-011",
-    "Jig chi tiết rời mảng đầu chassi GI26-3 JIG-CS 01",
-    "",
-    "",
-    ""
-  ],
-  [
-    "388",
-    "KLM-CK-HB-JIG-012",
-    "Jig chi tiết rời mảng đuôi chassi GI26-3 JIG-CS 02",
-    "",
-    "",
-    ""
-  ],
-  [
-    "389",
-    "KLM-CK-HB-JIG-013",
-    "Đồ gá hàn cốp vè trước (DJ10)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "390",
-    "KLM-CK-HB-JIG-014",
-    "Đồ gá hàn cốp vè sau (DJ11)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "391",
-    "KLM-CK-HB-JIG-015",
-    "Đồ gá hàn cốp tủ điện trái, phải (DJ12)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "392",
-    "KLM-CK-HB-JIG-016",
-    "Đồ gá hàn cốp lưới trái, phải (DJ13)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "393",
-    "KLM-CK-HB-JIG-017",
-    "Đồ gá hàn cốp hành lý (DJ14)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "394",
-    "KLM-CK-HB-JIG-018",
-    "Đồ gá hàn càng quay cốp hành lý (DJ18)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "395",
-    "KLM-CK-HB-JIG-019",
-    "Đồ gá hàn cửa khách (DJ22)",
-    "",
-    "",
-    ""
-  ],
-  [
-    "396",
+    "329",
     "KLM-CK-HB-TG-001",
     "Máy tẩy gỉ KLC-2000W",
     "",
@@ -3168,7 +2632,7 @@
     ""
   ],
   [
-    "397",
+    "330",
     "KLM-CK-ĐD-MD-028",
     "Máy dập khung H hai trục khuỷu",
     "",
@@ -3176,7 +2640,7 @@
     "24/11/2026"
   ],
   [
-    "398",
+    "331",
     "KLM-CK-ĐD-AMR-001",
     "Robot AMR",
     "",
@@ -3184,7 +2648,7 @@
     ""
   ],
   [
-    "399",
+    "332",
     "KLM-CK-KPT-MNK-001",
     "Hệ thống máy nén khí EG 160 11V + máy sấy khí PHL-1200",
     "",
@@ -3192,7 +2656,7 @@
     ""
   ],
   [
-    "400",
+    "333",
     "KLM-CK-KPT-MNK-002",
     "Hệ thống máy nén khí EG 160 11V + máy sấy khí PHL-1200",
     "",
@@ -3200,87 +2664,87 @@
     ""
   ],
   [
-    "401",
+    "334",
     "KLM-CK-HB-MHN-063",
-    "Máy hàn nhôm 400VP1 (Số 19)",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
     "01/01/2027"
   ],
   [
-    "402",
+    "335",
     "KLM-CK-HB-MHN-064",
-    "Máy hàn nhôm 400VP1 (Số 20)",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
     "01/01/2027"
   ],
   [
-    "403",
+    "336",
     "KLM-CK-HB-MHN-065",
-    "Máy hàn nhôm 400VP1 (Số 21)",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
     "01/01/2027"
   ],
   [
-    "404",
+    "337",
     "KLM-CK-HB-MHN-066",
-    "Máy hàn nhôm 400VP1 (Số 22)",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
     "01/01/2027"
   ],
   [
-    "405",
+    "338",
     "KLM-CK-HB-MHN-067",
-    "Máy hàn nhôm 400VP1 (Số 23)",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
     "01/01/2027"
   ],
   [
-    "406",
+    "339",
     "KLM-CK-HB-MHN-068",
-    "Máy hàn nhôm 400VP1 (Số 24)",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
     "01/01/2027"
   ],
   [
-    "407",
+    "340",
     "KLM-CK-HB-MHN-069",
-    "Máy hàn nhôm 400VP1 (Số 25)",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
     "01/01/2027"
   ],
   [
-    "408",
+    "341",
     "KLM-CK-HB-MHN-070",
-    "Máy hàn nhôm 400VP1 (Số 26)",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
     "01/01/2027"
   ],
   [
-    "409",
+    "342",
     "KLM-CK-HB-MHN-071",
-    "Máy hàn nhôm 400VP1 (Số 27)",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
     "01/01/2027"
   ],
   [
-    "410",
+    "343",
     "KLM-CK-HB-MHN-072",
-    "Máy hàn nhôm 400VP1 (Số 28)",
+    "Máy hàn nhôm 400VP1",
     "",
     "",
     "01/01/2027"
   ],
   [
-    "411",
+    "344",
     "KLM-CK-HB-JIG-003",
     "Bộ mâm quay 2 tấn",
     "",
@@ -3288,7 +2752,7 @@
     "01/01/2027"
   ],
   [
-    "412",
+    "345",
     "KLM-CK-HB-JIG-004",
     "Bộ mâm quay 2 tấn",
     "",
@@ -3296,55 +2760,55 @@
     "01/01/2027"
   ],
   [
-    "413",
+    "346",
     "KLM-CK-HB-JIG-005",
-    "Jig chi tiết rời mảng chassi GI26-3 JIG-CS 03",
+    "JIG T2-DA-01",
     "",
     "",
     "01/01/2027"
   ],
   [
-    "414",
+    "347",
     "KLM-CK-HB-JIG-006",
-    "Jig chi tiết rời mảng chassi GI26-3 JIG-CS 04",
+    "JIG T2-DA-02",
     "",
     "",
     "01/01/2027"
   ],
   [
-    "415",
+    "348",
     "KLM-CK-HB-JIG-007",
-    "Jig chi tiết rời mảng chassi GI26-3 JIG-CS 05",
+    "JIG T2-DU-01",
     "",
     "",
     "01/01/2027"
   ],
   [
-    "416",
+    "349",
     "KLM-CK-HB-JIG-008",
-    "Jig chi tiết rời mảng chassi GI26-3 JIG-CS 06",
+    "JIG T2-DU-02",
     "",
     "",
     "01/01/2027"
   ],
   [
-    "417",
+    "350",
     "KLM-CK-HB-JIG-009",
-    "Jig chi tiết rời mảng chassi GI26-3 JIG-CS 07",
+    "JIG HAN TRẠM 3",
     "",
     "",
     "01/01/2027"
   ],
   [
-    "418",
+    "351",
     "KLM-CK-HB-JIG-010",
-    "Jig chi tiết rời mảng chassi GI26-3 JIG-CS 08",
+    "JIG HAN TRẠM 5",
     "",
     "",
     "01/01/2027"
   ],
   [
-    "419",
+    "352",
     "KLM-CK-HB-JIG-011",
     "Jig chi tiết rời mảng đầu chassi GI26-3 JIG-CS 01",
     "",
@@ -3352,7 +2816,7 @@
     "01/01/2027"
   ],
   [
-    "420",
+    "353",
     "KLM-CK-HB-JIG-012",
     "Jig chi tiết rời mảng đuôi chassi GI26-3 JIG-CS 02",
     "",
@@ -3360,7 +2824,7 @@
     "01/01/2027"
   ],
   [
-    "421",
+    "354",
     "KLM-CK-HB-JIG-013",
     "Đồ gá hàn cốp vè trước (DJ10)",
     "",
@@ -3368,7 +2832,7 @@
     "01/01/2027"
   ],
   [
-    "422",
+    "355",
     "KLM-CK-HB-JIG-014",
     "Đồ gá hàn cốp vè sau (DJ11)",
     "",
@@ -3376,7 +2840,7 @@
     "01/01/2027"
   ],
   [
-    "423",
+    "356",
     "KLM-CK-HB-JIG-015",
     "Đồ gá hàn cốp tủ điện trái, phải (DJ12)",
     "",
@@ -3384,7 +2848,7 @@
     "01/01/2027"
   ],
   [
-    "424",
+    "357",
     "KLM-CK-HB-JIG-016",
     "Đồ gá hàn cốp lưới trái, phải (DJ13)",
     "",
@@ -3392,7 +2856,7 @@
     "01/01/2027"
   ],
   [
-    "425",
+    "358",
     "KLM-CK-HB-JIG-017",
     "Đồ gá hàn cốp hành lý (DJ14)",
     "",
@@ -3400,7 +2864,7 @@
     "01/01/2027"
   ],
   [
-    "426",
+    "359",
     "KLM-CK-HB-JIG-018",
     "Đồ gá hàn càng quay cốp hành lý (DJ18)",
     "",
@@ -3408,11 +2872,915 @@
     "01/01/2027"
   ],
   [
-    "427",
+    "360",
     "KLM-CK-HB-JIG-019",
     "Đồ gá hàn cửa khách (DJ22)",
     "",
     "",
     "01/01/2027"
+  ],
+  [
+    "361",
+    "KLM-CK-ĐD-MD-029",
+    "Máy dập dầm dọc 6300T và hệ thống cấp phôi tự động",
+    "",
+    "",
+    ""
+  ],
+  [
+    "362",
+    "KLM-CK-ĐD-ĐL-001",
+    "Dây chuyền đột lỗ CNC",
+    "",
+    "",
+    ""
+  ],
+  [
+    "363",
+    "KLM-CK-ĐD-MLT-004",
+    "Máy cắt laser 12m HLE-25120 và Hệ thống cấp phôi và dỡ thành phẩm",
+    "",
+    "",
+    ""
+  ],
+  [
+    "364",
+    "KLM-CK-ĐD-MD-016",
+    "Máy dập 2500T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "365",
+    "KLM-CK-ĐD-MD-017",
+    "Máy dập 1000T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "366",
+    "KLM-CK-ĐD-MD-018",
+    "Máy dập 1000T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "367",
+    "KLM-CK-ĐD-MD-019",
+    "Máy dập 1600T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "368",
+    "KLM-CK-ĐD-RBG-001",
+    "Robot gắp phôi IRB 6700-150/3.2 dập cỡ A",
+    "",
+    "",
+    ""
+  ],
+  [
+    "369",
+    "KLM-CK-ĐD-RBG-002",
+    "Robot gắp phôi IRB 6700-150/3.2 dập cỡ A",
+    "",
+    "",
+    ""
+  ],
+  [
+    "370",
+    "KLM-CK-ĐD-RBG-003",
+    "Robot gắp phôi IRB 6700-150/3.2 dập cỡ A",
+    "",
+    "",
+    ""
+  ],
+  [
+    "371",
+    "KLM-CK-ĐD-RBG-004",
+    "Robot gắp phôi IRB 6700-150/3.2 dập cỡ A",
+    "",
+    "",
+    ""
+  ],
+  [
+    "372",
+    "KLM-CK-ĐD-RBG-005",
+    "Robot gắp phôi IRB 6700-150/3.2 dập cỡ A",
+    "",
+    "",
+    ""
+  ],
+  [
+    "373",
+    "KLM-CK-ĐD-RBG-006",
+    "Robot gắp phôi IRB 6700-150/3.2 dập cỡ A",
+    "",
+    "",
+    ""
+  ],
+  [
+    "374",
+    "KLM-CK-ĐD-BT-001",
+    "Hệ thống băng tải, bàn cấp phôi + máy phun dầu",
+    "",
+    "",
+    ""
+  ],
+  [
+    "375",
+    "KLM-CK-ĐD-MD-020",
+    "Máy dập 1600T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "376",
+    "KLM-CK-ĐD-MD-021",
+    "Máy dập 800T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "377",
+    "KLM-CK-ĐD-MD-022",
+    "Máy dập 800T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "378",
+    "KLM-CK-ĐD-MD-023",
+    "Máy dập 1000T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "379",
+    "KLM-CK-ĐD-RBG-007",
+    "Robot gắp phôi IRB 6700-150/3.2 dập cỡ B",
+    "",
+    "",
+    ""
+  ],
+  [
+    "380",
+    "KLM-CK-ĐD-RBG-008",
+    "Robot gắp phôi IRB 6700-150/3.2 dập cỡ B",
+    "",
+    "",
+    ""
+  ],
+  [
+    "381",
+    "KLM-CK-ĐD-RBG-009",
+    "Robot gắp phôi IRB 6700-150/3.2 dập cỡ B",
+    "",
+    "",
+    ""
+  ],
+  [
+    "382",
+    "KLM-CK-ĐD-RBG-010",
+    "Robot gắp phôi IRB 6700-150/3.2 dập cỡ B",
+    "",
+    "",
+    ""
+  ],
+  [
+    "383",
+    "KLM-CK-ĐD-RBG-011",
+    "Robot gắp phôi IRB 6700-150/3.2 dập cỡ B",
+    "",
+    "",
+    ""
+  ],
+  [
+    "384",
+    "KLM-CK-ĐD-RBG-012",
+    "Robot gắp phôi IRB 6700-150/3.2 dập cỡ B",
+    "",
+    "",
+    ""
+  ],
+  [
+    "385",
+    "KLM-CK-ĐD-BT-002",
+    "Hệ thống băng tải, bàn cấp phôi + máy phun dầu",
+    "",
+    "",
+    ""
+  ],
+  [
+    "386",
+    "KLM-CK-ĐD-MD-024",
+    "Máy dập 630T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "387",
+    "KLM-CK-ĐD-MD-025",
+    "Máy dập 500T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "388",
+    "KLM-CK-ĐD-MD-026",
+    "Máy dập 500T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "389",
+    "KLM-CK-ĐD-MD-027",
+    "Máy dập 630T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "390",
+    "KLM-CK-ĐD-RBG-013",
+    "Robot gắp phôi IRB 6700-150/3.2 dập cỡ C",
+    "",
+    "",
+    ""
+  ],
+  [
+    "391",
+    "KLM-CK-ĐD-RBG-014",
+    "Robot gắp phôi IRB 6700-150/3.2 dập cỡ C",
+    "",
+    "",
+    ""
+  ],
+  [
+    "392",
+    "KLM-CK-ĐD-RBG-015",
+    "Robot gắp phôi IRB 6700-150/3.2 dập cỡ C",
+    "",
+    "",
+    ""
+  ],
+  [
+    "393",
+    "KLM-CK-ĐD-RBG-016",
+    "Robot gắp phôi IRB 6700-150/3.2 dập cỡ C",
+    "",
+    "",
+    ""
+  ],
+  [
+    "394",
+    "KLM-CK-ĐD-RBG-017",
+    "Robot gắp phôi IRB 6700-150/3.2 dập cỡ C",
+    "",
+    "",
+    ""
+  ],
+  [
+    "395",
+    "KLM-CK-ĐD-BT-003",
+    "Cụm băng tải và bàn cấp phôi",
+    "",
+    "",
+    ""
+  ],
+  [
+    "396",
+    "KLM-CK-ĐD-BT-018",
+    "Hệ thống băng tải phế liệu",
+    "",
+    "",
+    ""
+  ],
+  [
+    "397",
+    "KLM-CK-ĐD-MD-001",
+    "Máy dập 260T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "398",
+    "KLM-CK-ĐD-MD-002",
+    "Máy dập 200T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "399",
+    "KLM-CK-ĐD-MD-003",
+    "Máy dập 160T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "400",
+    "KLM-CK-ĐD-MD-004",
+    "Máy dập 160T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "401",
+    "KLM-CK-ĐD-MD-005",
+    "Máy dập 160T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "402",
+    "KLM-CK-ĐD-MD-006",
+    "Máy dập 160T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "403",
+    "KLM-CK-ĐD-MD-007",
+    "Máy dập 160T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "404",
+    "KLM-CK-ĐD-MD-008",
+    "Máy dập 110T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "405",
+    "KLM-CK-ĐD-MD-009",
+    "Máy dập 80T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "406",
+    "KLM-CK-ĐD-MD-010",
+    "Máy dập 80T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "407",
+    "KLM-CK-ĐD-MD-011",
+    "Máy dập 80T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "408",
+    "KLM-CK-ĐD-MD-012",
+    "Máy dập 110T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "409",
+    "KLM-CK-ĐD-MD-013",
+    "Máy dập 110T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "410",
+    "KLM-CK-ĐD-MD-014",
+    "Máy dập 110T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "411",
+    "KLM-CK-ĐD-MD-015",
+    "Máy dập 110T",
+    "",
+    "",
+    ""
+  ],
+  [
+    "412",
+    "KLM-CK-KPT-AR-001",
+    "Hệ thống khí trộn Argon-C02",
+    "",
+    "",
+    ""
+  ],
+  [
+    "413",
+    "KLM-CK-CKC-MKL-001",
+    "Máy khắc Laser DT LF60",
+    "",
+    "",
+    ""
+  ],
+  [
+    "414",
+    "KLM-CK-TĐH-MNK-001",
+    "Máy nén khí trục vít AEMG AG-20A-AD",
+    "",
+    "",
+    ""
+  ],
+  [
+    "415",
+    "KLM-CK-TĐH-MNK-002",
+    "Máy nén khí trục vít AEMG AG-20A-AD",
+    "",
+    "",
+    ""
+  ],
+  [
+    "416",
+    "KLM-CK-TĐH-MNK-003",
+    "Máy nén khí trục vít AEMG AG-20A-AD",
+    "",
+    "",
+    ""
+  ],
+  [
+    "417",
+    "KLM-CK-TT-DC-001",
+    "Dây chuyền cán thép hộp ZG60-76",
+    "",
+    "",
+    ""
+  ],
+  [
+    "418",
+    "KLM-CK-TT-MNK-004",
+    "Máy nén khí trục vít AEMG AG-30AH",
+    "",
+    "",
+    ""
+  ],
+  [
+    "419",
+    "KLM-CK-TT-MNK-005",
+    "Máy nén khí trục vít AEMG AG-75HA",
+    "",
+    "",
+    ""
+  ],
+  [
+    "420",
+    "KLM-CK-TT-MNK-006",
+    "Máy nén khí trục vít AEMG AG-20AH",
+    "",
+    "",
+    ""
+  ],
+  [
+    "421",
+    "KLM-CK-TT-MNK-007",
+    "Máy nén khí trục vít AEMG AG-50AH",
+    "",
+    "",
+    ""
+  ],
+  [
+    "422",
+    "KLM-CK-TT-CT-001",
+    "Máy cán tôn hai tầng",
+    "",
+    "",
+    ""
+  ],
+  [
+    "423",
+    "KLM-CK-TT-DC-003",
+    "Dây chuyền xả băng",
+    "",
+    "",
+    ""
+  ],
+  [
+    "424",
+    "KLM-CK-TT-DC-002",
+    "Dây chuyền xả cuộn cắt tấm",
+    "",
+    "",
+    ""
+  ],
+  [
+    "425",
+    "KLM-CK-HT-DC-004",
+    "Dây chuyền máy cán tổng hợp",
+    "",
+    "",
+    ""
+  ],
+  [
+    "426",
+    "KLM-CK-HT-DC-005",
+    "Dây chuyền máy cán tole tấm bên",
+    "",
+    "",
+    ""
+  ],
+  [
+    "427",
+    "KLM-CK-HT-DC-006",
+    "Dây chuyền máy cán tole sàn",
+    "",
+    "",
+    ""
+  ],
+  [
+    "428",
+    "KLM-CK-HT-MU-008",
+    "Máy uốn khung mặt dựng",
+    "",
+    "",
+    ""
+  ],
+  [
+    "429",
+    "KLM-CK-HB-MH-069",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "430",
+    "KLM-CK-HB-MH-070",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "431",
+    "KLM-CK-HB-MH-071",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "432",
+    "KLM-CK-HB-MH-072",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "433",
+    "KLM-CK-HB-MH-073",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "434",
+    "KLM-CK-HB-MH-074",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "435",
+    "KLM-CK-HB-MH-075",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "436",
+    "KLM-CK-HB-MH-076",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "437",
+    "KLM-CK-HB-MH-077",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "438",
+    "KLM-CK-HB-MH-078",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "439",
+    "KLM-CK-HB-MH-079",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "440",
+    "KLM-CK-HB-MH-080",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "441",
+    "KLM-CK-HB-MH-081",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "442",
+    "KLM-CK-HB-MH-082",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "443",
+    "KLM-CK-HB-MH-083",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "444",
+    "KLM-CK-HB-MH-084",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "445",
+    "KLM-CK-HB-MH-085",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "446",
+    "KLM-CK-HB-MH-086",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "447",
+    "KLM-CK-HB-MH-087",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "448",
+    "KLM-CK-HB-MH-088",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "449",
+    "KLM-CK-HB-MH-089",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "450",
+    "KLM-CK-HB-MH-090",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "451",
+    "KLM-CK-HB-MH-091",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "452",
+    "KLM-CK-HB-MH-092",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "453",
+    "KLM-CK-HB-MH-093",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "454",
+    "KLM-CK-HB-MH-094",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "455",
+    "KLM-CK-HB-MH-095",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "456",
+    "KLM-CK-HB-MH-096",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "457",
+    "KLM-CK-HB-MH-097",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "458",
+    "KLM-CK-HB-MH-098",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "459",
+    "KLM-CK-HB-MH-099",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "460",
+    "KLM-CK-HB-MH-100",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "461",
+    "KLM-CK-HB-MH-101",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "462",
+    "KLM-CK-HB-MH-102",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "463",
+    "KLM-CK-HB-MH-103",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "464",
+    "KLM-CK-HB-MH-104",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "465",
+    "KLM-CK-HB-MH-105",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "466",
+    "KLM-CK-HB-MH-106",
+    "Máy hàn 350FR2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "467",
+    "KLM-CK-HB-MH-137",
+    "Máy hàn 350RX1",
+    "",
+    "",
+    ""
+  ],
+  [
+    "468",
+    "KLM-CK-HB-MH-138",
+    "Máy hàn 350RX1",
+    "",
+    "",
+    ""
+  ],
+  [
+    "469",
+    "KLM-CK-HB-MH-000",
+    "Máy hàn Mig/Mag NB-250E JASIC",
+    "",
+    "",
+    ""
+  ],
+  [
+    "470",
+    "KLM-CK-KPT-TLM-002",
+    "Cooling tower 2",
+    "",
+    "",
+    ""
+  ],
+  [
+    "471",
+    "KLM-CK-HB-MHT-007",
+    "Máy hàn TIG AC/DC",
+    "",
+    "",
+    ""
+  ],
+  [
+    "472",
+    "KLM-CK-KPT-TLM-001",
+    "Cooling tower 1",
+    "",
+    "",
+    ""
+  ],
+  [
+    "473",
+    "KLM-CK-KPT-TLM-003",
+    "Cooling tower 3",
+    "",
+    "",
+    ""
   ]
 ]
